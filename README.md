@@ -500,15 +500,11 @@ ai-document-assistant/
 
 
 
-\- \*\*Singleton embedding model\*\* — loaded once per process to avoid reloading on every request
-
-\- \*\*Per-page chunking\*\* — preserves page numbers for accurate citations
-
-\- \*\*ChromaDB reset on upload\*\* — ensures queries only target the current document
-
-\- \*\*Strict system prompt\*\* — prevents the LLM from inventing information
-
-\- \*\*Environment-based LLM config\*\* — swap Groq / OpenAI / OpenRouter by changing 3 env vars
+- **Embedding model:** The model is loaded once so it can be reused.
+- **Page-based text splitting:** Text is divided into smaller parts while keeping page numbers.
+- **Document storage:** ChromaDB stores document information for searching.
+- **AI instructions:** The AI is instructed to answer using information from the uploaded document.
+- **API configuration:** Environment variables are used to configure the AI API.
 
 
 
