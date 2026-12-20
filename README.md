@@ -2,7 +2,7 @@
 
 
 
-\# 🤖 AI Document Assistant
+\#  🤖 Agentic AI
 
 
 
@@ -10,7 +10,7 @@
 
 
 
-An end-to-end RAG (Retrieval-Augmented Generation) application that lets you upload a PDF and chat with its content — with \*\*source/page citations\*\* for every answer.
+An AI-powered document assistant that allows users to upload PDF files, ask questions about their content, and receive answers supported by relevant document sources and page citations.
 
 
 
@@ -50,9 +50,9 @@ An end-to-end RAG (Retrieval-Augmented Generation) application that lets you upl
 
 
 
-\*\*AI Document Assistant\*\* is a full-stack AI application built as a Master's-level portfolio project.
+\*\***Agentic AI** is a full-stack AI application designed to make document understanding easier through intelligent question answering and retrieval.
 
-Upload a PDF, ask questions in natural language (English, French, Arabic, ...), and get \*\*grounded answers\*\* generated strictly from the document content — never invented.
+Upload a PDF, ask questions in natural language, and receive answers based on information retrieved from the document.
 
 
 
@@ -82,7 +82,7 @@ Every answer comes with the \*\*exact pages and text chunks\*\* used by the retr
 
 \- ⚡ \*\*Modern UI\*\* — clean, responsive, single-page React interface
 
-\- 🛡️ \*\*No Hallucinations\*\* — if the answer isn't in the document, the system says so
+\- 🛡️ \*\*Grounded Responses\*\* — if the answer isn't in the document, the system says so
 
 
 
@@ -354,7 +354,7 @@ Open → http://localhost:5173
 
 ```
 
-ai-document-assistant/
+Agentic AI/
 
 │
 
@@ -503,7 +503,7 @@ ai-document-assistant/
 - **Embedding model:** The model is loaded once so it can be reused.
 - **Page-based text splitting:** Text is divided into smaller parts while keeping page numbers.
 - **Document storage:** ChromaDB stores document information for searching.
-- **AI instructions:** The AI is instructed to answer using information from the uploaded document.
+-- **LLM configuration:** The AI model, API key, and API endpoint are configured using environment variables.
 - **API configuration:** Environment variables are used to configure the AI API.
 
 
@@ -512,19 +512,13 @@ ai-document-assistant/
 
 
 
-\## 👩‍💻 Author
+\## ## 👨‍💻 Project Credits
 
+**Original Developer:** Abir Aloui
 
+**Customization and Further Development:** Gemechis Yadesa
 
-\*\*Abir Aloui\*\*
-
-
-
-\- 🎓 Master's Student
-
-\- 📧 alouiabir470@gmail.com
-
-\- 🐙 GitHub: \[@abiraloui](https://github.com/abiraloui)
+This project is based on an existing open-source project and has been customized and further developed..
 
 
 
