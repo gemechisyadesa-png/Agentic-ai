@@ -95,9 +95,9 @@ export default function FileUpload({ onDocumentReady }) {
 
   return (
     <div className="card">
-      <h2 className="card__title">Upload a document</h2>
+      <h2 className="card__title">Upload Your Document</h2>
       <p className="card__subtitle">
-        Drag & drop a PDF file here, or click to browse. Maximum size: {MAX_SIZE_MB} MB.
+        Upload your PDF and let Agentic AI help you understand its contents. Maximum size: {MAX_SIZE_MB} MB.
       </p>
 
       <div
@@ -133,9 +133,9 @@ export default function FileUpload({ onDocumentReady }) {
         </div>
 
         <div className="upload__title">
-          {uploading ? 'Processing...' : 'Drop your PDF here'}
+        {uploading ? 'Analyzing your PDF...' : 'Drop your PDF here'}
         </div>
-        <div className="upload__hint">or click to select a file</div>
+      <div className="upload__hint">or click to browse your files</div>
       </div>
 
       {/* File info */}

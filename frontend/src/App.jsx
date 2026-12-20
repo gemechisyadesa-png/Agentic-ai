@@ -42,8 +42,8 @@ export default function App() {
             </svg>
           </div>
           <div className="header__text">
-            <h1>AI Document Assistant</h1>
-            <p>Ask questions about your documents using AI</p>
+            <h1>Agentic AI</h1>
+          Agentic AI · Intelligent Document Assistant · Built with FastAPI + React
           </div>
         </div>
       </header>

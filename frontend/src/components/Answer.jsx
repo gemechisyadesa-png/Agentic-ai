@@ -3,7 +3,7 @@ export default function Answer({ text }) {
 
   return (
     <div className="answer">
-      <div className="answer__label">Answer</div>
+ <div className="answer__label">🤖 Agentic AI Response</div>
       <div className="answer__text">{text}</div>
     </div>
   )

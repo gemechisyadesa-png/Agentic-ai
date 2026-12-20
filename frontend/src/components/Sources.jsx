@@ -4,7 +4,7 @@ export default function Sources({ items }) {
   return (
     <div className="sources">
       <div className="sources__title">
-        Sources · {items.length} passage{items.length > 1 ? 's' : ''} retrieved
+       📚 Document References · {items.length} passage{items.length > 1 ? 's' : ''} retrieved
       </div>
 
       <div className="sources__list">

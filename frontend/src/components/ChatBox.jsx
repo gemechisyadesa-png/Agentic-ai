@@ -27,11 +27,11 @@ export default function ChatBox({ disabled, onAnswer }) {
 
   return (
     <div className="card">
-      <h2 className="card__title">Ask a question</h2>
+   <h2 className="card__title">Chat with Your Document</h2>
       <p className="card__subtitle">
         {disabled
           ? 'Upload a document first to enable the chat.'
-          : 'Ask anything about the content of your PDF.'}
+        : 'Ask questions and explore the information in your uploaded document.'}
       </p>
 
       <form className="chat-form" onSubmit={handleSubmit}>
@@ -41,7 +41,7 @@ export default function ChatBox({ disabled, onAnswer }) {
           placeholder={
             disabled
               ? 'Waiting for a document...'
-              : 'e.g. What is the main topic of this document?'
+             : 'Ask Agentic AI anything about your document...'
           }
           value={question}
           onChange={(e) => setQuestion(e.target.value)}
@@ -74,7 +74,7 @@ export default function ChatBox({ disabled, onAnswer }) {
                 <line x1="22" y1="2" x2="11" y2="13" />
                 <polygon points="22 2 15 22 11 13 2 9 22 2" />
               </svg>
-              Ask AI
+              Ask Agentic AI
             </>
           )}
         </button>
